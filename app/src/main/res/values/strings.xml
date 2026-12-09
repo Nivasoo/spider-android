@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="assetStatements" translatable="false">[{ \"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": {\"namespace\": \"web\", \"site\": \"https://spidercloud.kk15aitechnologypvt.com\"}}]</string>
+    <string name="assetStatements" translatable="false">[{ \"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": {\"namespace\": \"web\", \"site\": \"https://spider.nirvanabnb.com\"}}]</string>
     <string name="shareTarget" translatable="false">{\"action\": \"/\", \"method\": \"GET\", \"params\": {\"title\": \"share_title\", \"text\": \"share_text\", \"url\": \"share_url\"}}</string>
     <string name="shortcutNew">New chat</string>
     <string name="shortcutIncognito">Incognito chat</string>

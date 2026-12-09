@@ -3,11 +3,11 @@
     <shortcut android:shortcutId="new_chat" android:enabled="true" android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/shortcutNew">
         <intent android:action="android.intent.action.VIEW" android:targetPackage="com.kk15.spider"
             android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
-            android:data="https://spidercloud.kk15aitechnologypvt.com/?source=shortcut" />
+            android:data="https://spider.nirvanabnb.com/?source=shortcut" />
     </shortcut>
     <shortcut android:shortcutId="incognito" android:enabled="true" android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/shortcutIncognito">
         <intent android:action="android.intent.action.VIEW" android:targetPackage="com.kk15.spider"
             android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
-            android:data="https://spidercloud.kk15aitechnologypvt.com/?incognito=1" />
+            android:data="https://spider.nirvanabnb.com/?incognito=1" />
     </shortcut>
 </shortcuts>

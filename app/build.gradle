@@ -2,9 +2,9 @@ plugins {
     id 'com.android.application'
 }
 
-// Spider for Android by KK15 AI Technology: a Trusted Web Activity for spidercloud.kk15aitechnologypvt.com
+// Spider for Android by KK15 AI Technology: a Trusted Web Activity for spider.nirvanabnb.com
 def twa = [
-    hostName       : 'spidercloud.kk15aitechnologypvt.com',
+    hostName       : 'spider.nirvanabnb.com',
     launchUrl      : '/?source=android',
     name           : 'Spider',
     themeColor     : '#0d0f13',
