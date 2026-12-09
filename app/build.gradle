@@ -1,0 +1,51 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Spider for Android by KK15 AI Technology: a Trusted Web Activity for spidercloud.kk15aitechnologypvt.com
+def twa = [
+    hostName       : 'spidercloud.kk15aitechnologypvt.com',
+    launchUrl      : '/?source=android',
+    name           : 'Spider',
+    themeColor     : '#0d0f13',
+    navigationColor: '#0d0f13',
+    backgroundColor: '#0d0f13',
+]
+
+android {
+    namespace 'com.kk15.spider'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.kk15.spider'
+        minSdk 23
+        targetSdk 36
+        versionCode Integer.parseInt(System.getenv('VERSION_CODE') ?: '1')
+        versionName System.getenv('VERSION_NAME') ?: '1.2.0'
+
+        resValue 'string', 'appName', twa.name
+        resValue 'string', 'launcherName', twa.name
+        resValue 'string', 'hostName', twa.hostName
+        resValue 'string', 'launchUrl', 'https://' + twa.hostName + twa.launchUrl
+        resValue 'color', 'colorPrimary', twa.themeColor
+        resValue 'color', 'navigationColor', twa.navigationColor
+        resValue 'color', 'backgroundColor', twa.backgroundColor
+        resValue 'string', 'providerAuthority', 'com.kk15.spider.fileprovider'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildFeatures { resValues true }
+}
+
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.5.0'
+}
